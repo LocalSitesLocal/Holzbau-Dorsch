@@ -1,0 +1,6 @@
+import { createServer } from 'vite';
+import { viteOptions } from './vite-options.mjs';
+
+const server = await createServer(viteOptions);
+await server.listen();
+server.printUrls();
